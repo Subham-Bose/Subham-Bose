@@ -1,76 +1,69 @@
 # Hi, I'm Subham Bose 👋
 
-### Senior Software Engineer | .NET | Angular | Software Development
+### Senior Software Engineer | C# | .NET | Angular
 
-I'm a Senior Software Engineer interested in building reliable, maintainable and scalable software applications.
+I’m a software engineer focused on building maintainable web applications with **C#/.NET** on the backend and **Angular/TypeScript** on the frontend. I enjoy solving engineering problems, improving code quality, and learning new technologies through hands-on projects.
 
-I enjoy solving engineering problems, exploring new technologies and continuously improving my software development skills.
+## About Me
 
-### About Me
+- Working primarily with **C#, ASP.NET Core, .NET, Angular, and TypeScript**.
+- Interested in API design, clean code, application architecture, and automated testing.
+- Enjoy building small projects to understand concepts in depth.
+- Currently learning more about AI-powered applications, agentic workflows, and system design.
 
-- Experienced in software development using **C#, .NET and Angular**.
-- Working with modern frontend technologies, including **TypeScript and JavaScript**.
-- Interested in clean code, software architecture, application performance and maintainable solutions.
-- Exploring AI engineering, AI agents and Model Context Protocol (MCP).
-- Learning system design and scalable application architecture.
-- Enjoy experimenting with new technologies through hands-on projects.
+## Technologies
 
-### Technical Skills
-
-**Backend Development**
-- C#
-- .NET / ASP.NET Core
+**Backend**
+- C#, .NET, ASP.NET Core
 - REST APIs
-- Entity Framework Core
+- JWT authentication concepts
 
-**Frontend Development**
+**Frontend**
 - Angular
-- TypeScript
-- JavaScript
-- HTML5
-- CSS3
+- TypeScript and JavaScript
+- RxJS and Angular Signals
+- HTML and CSS
 
 **Testing**
-- Jest
-- Unit Testing
+- Jest and unit testing
+- Vitest (used in a learning project)
 
-**Database**
-- SQL
-
-**Tools & Development Environment**
-- Git & GitHub
-- Visual Studio Code
-- WebStorm
+**Developer Tools**
+- Git and GitHub
+- Visual Studio Code and WebStorm
 - Docker
 - PowerShell
+- Postman and Swagger / OpenAPI
 
-**Cloud & Infrastructure**
-- Microsoft Azure
-- Azure Storage Emulator (Azurite)
+## Selected Projects
 
-### Currently Exploring
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [Key-Based Messaging](https://github.com/Subham-Bose/key-based-messaging) | Full-stack demo showing how a backend can return message keys and parameters while Angular resolves localized UI messages. | .NET 10, ASP.NET Core, C# 14, Angular 21, TypeScript, Signals |
+| [URL Shortening Service](https://github.com/Subham-Bose/URL-Shortening-Application) | REST API for generating short URLs and redirecting users to the original URLs. | C#, ASP.NET Core, .NET |
+| [ASP.NET Core JWT Authentication](https://github.com/Subham-Bose/asp.net-core-6-jwt-authentication) | Sample implementation exploring JWT authentication and the OAuth 2.0 Client Credentials flow. | ASP.NET Core 6, JWT, OAuth 2.0 |
+| [Angular, RxJS and Signals Fundamentals](https://github.com/Subham-Bose/angular-rxjs-signals-fundamentals) | Sample code and exercises covering reactive programming, RxJS, Signals, and state management in Angular. | Angular, RxJS, Signals |
 
-- AI Engineering and Generative AI
-- AI Agents and Agentic Applications
-- Model Context Protocol (MCP)
-- System Design and Distributed Systems
-- Three.js and 3D Web Development
+## Currently Exploring
+
+- Generative AI and AI application development
+- AI agents, tool calling, and Model Context Protocol (MCP)
+- System design and distributed systems
 - Modern .NET application architecture
+- Three.js and 3D experiences on the web
 
-### What I'm Interested In
+## Connect
 
-- Building full-stack applications using .NET and Angular.
-- Understanding how AI-powered applications work.
-- Exploring software architecture and design patterns.
-- Improving application performance and code quality.
-- Learning through practical projects and experimentation.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/subham-bose-4581a81b0)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github&logoColor=white)](https://github.com/Subham-Bose)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:subham.bose@yahoo.in)
 
-### GitHub Statistics
+## GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Subham-Bose&show_icons=true&theme=transparent)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Subham-Bose&show_icons=true&theme=transparent&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Subham-Bose&layout=compact&theme=transparent)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Subham-Bose&layout=compact&theme=transparent&hide_border=true)
 
 ---
 
-*Always learning, building and exploring new technologies.*
+*Always learning, building, and improving.*
