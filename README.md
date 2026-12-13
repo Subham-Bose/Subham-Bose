@@ -1,69 +1,97 @@
+<div align="center">
+
 # Hi, I'm Subham Bose 👋
 
-### Senior Software Engineer | C# | .NET | Angular
+<a href="https://github.com/Subham-Bose">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=512BD4&center=true&vCenter=true&width=600&lines=Senior+Software+Engineer;C%23+%7C+.NET+%7C+ASP.NET+Core;Angular+%7C+TypeScript+%7C+Signals;Exploring+AI+agents+%26+MCP" alt="Typing SVG" />
+</a>
 
-I’m a software engineer focused on building maintainable web applications with **C#/.NET** on the backend and **Angular/TypeScript** on the frontend. I enjoy solving engineering problems, improving code quality, and learning new technologies through hands-on projects.
+<p>
+  <a href="https://linkedin.com/in/subham-bose-4581a81b0"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:subham.bose@yahoo.in"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Subham-Bose&style=for-the-badge&color=512BD4&label=Profile+views" alt="Profile views" />
+</p>
 
-## About Me
-
-- Working primarily with **C#, ASP.NET Core, .NET, Angular, and TypeScript**.
-- Interested in API design, clean code, application architecture, and automated testing.
-- Enjoy building small projects to understand concepts in depth.
-- Currently learning more about AI-powered applications, agentic workflows, and system design.
-
-## Technologies
-
-**Backend**
-- C#, .NET, ASP.NET Core
-- REST APIs
-- JWT authentication concepts
-
-**Frontend**
-- Angular
-- TypeScript and JavaScript
-- RxJS and Angular Signals
-- HTML and CSS
-
-**Testing**
-- Jest and unit testing
-- Vitest (used in a learning project)
-
-**Developer Tools**
-- Git and GitHub
-- Visual Studio Code and WebStorm
-- Docker
-- PowerShell
-- Postman and Swagger / OpenAPI
-
-## Selected Projects
-
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [Key-Based Messaging](https://github.com/Subham-Bose/key-based-messaging) | Full-stack demo showing how a backend can return message keys and parameters while Angular resolves localized UI messages. | .NET 10, ASP.NET Core, C# 14, Angular 21, TypeScript, Signals |
-| [URL Shortening Service](https://github.com/Subham-Bose/URL-Shortening-Application) | REST API for generating short URLs and redirecting users to the original URLs. | C#, ASP.NET Core, .NET |
-| [ASP.NET Core JWT Authentication](https://github.com/Subham-Bose/asp.net-core-6-jwt-authentication) | Sample implementation exploring JWT authentication and the OAuth 2.0 Client Credentials flow. | ASP.NET Core 6, JWT, OAuth 2.0 |
-| [Angular, RxJS and Signals Fundamentals](https://github.com/Subham-Bose/angular-rxjs-signals-fundamentals) | Sample code and exercises covering reactive programming, RxJS, Signals, and state management in Angular. | Angular, RxJS, Signals |
-
-## Currently Exploring
-
-- Generative AI and AI application development
-- AI agents, tool calling, and Model Context Protocol (MCP)
-- System design and distributed systems
-- Modern .NET application architecture
-- Three.js and 3D experiences on the web
-
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/subham-bose-4581a81b0)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github&logoColor=white)](https://github.com/Subham-Bose)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:subham.bose@yahoo.in)
-
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Subham-Bose&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Subham-Bose&layout=compact&theme=transparent&hide_border=true)
+</div>
 
 ---
 
-*Always learning, building, and improving.*
+## 🧑‍💻 About Me
+
+I build **maintainable web applications** with **C# / .NET** on the backend and **Angular / TypeScript** on the frontend. I care about clean code, good API design and automated tests — and I learn best by building small, focused projects that dig into one concept at a time.
+
+- 🔭 Working primarily with **C#, ASP.NET Core, Angular and TypeScript**
+- 🧱 Interested in **API design, clean architecture and automated testing**
+- 🌱 Currently learning **AI-powered applications, agentic workflows and system design**
+- 📫 Happy to connect — reach me on [LinkedIn](https://linkedin.com/in/subham-bose-4581a81b0) or by [email](mailto:subham.bose@yahoo.in)
+
+## 🛠️ Tech Stack
+
+**Backend**
+<p>
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+  <img src="https://img.shields.io/badge/REST_APIs-0096D6?style=flat-square&logo=openapiinitiative&logoColor=white" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+</p>
+
+**Frontend**
+<p>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white" alt="RxJS" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+</p>
+
+**Testing**
+<p>
+  <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+</p>
+
+**Tools**
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/WebStorm-000000?style=flat-square&logo=webstorm&logoColor=white" alt="WebStorm" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger" />
+</p>
+
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| 🌐 **[Key-Based Messaging](https://github.com/Subham-Bose/key-based-messaging)** | Full-stack demo where the backend returns message keys and parameters, and Angular resolves localized UI messages. | `.NET 10` `C# 14` `ASP.NET Core` `Angular 21` `Signals` |
+| 🔗 **[URL Shortening Service](https://github.com/Subham-Bose/URL-Shortening-Application)** | REST API that generates short URLs and redirects users to the original link. | `C#` `ASP.NET Core` `.NET` |
+| 🔐 **[ASP.NET Core JWT Authentication](https://github.com/Subham-Bose/asp.net-core-6-jwt-authentication)** | Sample implementation of JWT authentication and the OAuth 2.0 Client Credentials flow. | `ASP.NET Core 6` `JWT` `OAuth 2.0` |
+| ⚡ **[Angular, RxJS & Signals Fundamentals](https://github.com/Subham-Bose/angular-rxjs-signals-fundamentals)** | Exercises covering reactive programming, RxJS, Signals and state management in Angular. | `Angular` `RxJS` `Signals` |
+
+## 🔭 Currently Exploring
+
+- 🤖 Generative AI and AI application development
+- 🧩 AI agents, tool calling and the Model Context Protocol (MCP)
+- 🏗️ System design and distributed systems
+- 🧱 Modern .NET application architecture
+- 🎨 Three.js and 3D experiences on the web
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Subham-Bose&show_icons=true&theme=transparent&hide_border=true&title_color=512BD4&icon_color=512BD4&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Subham-Bose&layout=compact&theme=transparent&hide_border=true&title_color=512BD4" alt="Top languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=Subham-Bose&theme=transparent&hide_border=true&ring=512BD4&fire=DD0031&currStreakLabel=512BD4" alt="GitHub streak" />
+</div>
+
+---
+
+<div align="center">
+  <i>Always learning, building and improving.</i>
+</div>
