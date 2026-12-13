@@ -70,8 +70,9 @@ I build **maintainable web applications** with **C# / .NET** on the backend and 
 | --- | --- | --- |
 | 🌐 **[Key-Based Messaging](https://github.com/Subham-Bose/key-based-messaging)** | Full-stack demo where the backend returns message keys and parameters, and Angular resolves localized UI messages. | `.NET 10` `C# 14` `ASP.NET Core` `Angular 21` `Signals` |
 | 🔗 **[URL Shortening Service](https://github.com/Subham-Bose/URL-Shortening-Application)** | REST API that generates short URLs and redirects users to the original link. | `C#` `ASP.NET Core` `.NET` |
-| 🔐 **[ASP.NET Core JWT Authentication](https://github.com/Subham-Bose/asp.net-core-6-jwt-authentication)** | Sample implementation of JWT authentication and the OAuth 2.0 Client Credentials flow. | `ASP.NET Core 6` `JWT` `OAuth 2.0` |
-| ⚡ **[Angular, RxJS & Signals Fundamentals](https://github.com/Subham-Bose/angular-rxjs-signals-fundamentals)** | Exercises covering reactive programming, RxJS, Signals and state management in Angular. | `Angular` `RxJS` `Signals` |
+| 🚗 **[License Plate Recognition API](https://github.com/Subham-Bose/License-Plate-Recognition)** | ASP.NET Core API that accepts image uploads and extracts license plate details via the PlateRecognizer API, with robust error handling. | `ASP.NET Core` `.NET 8` `REST` `Image upload` |
+| 🔐 **[JWT Authentication API](https://github.com/Subham-Bose/JWT_AUTHORIZATION_AUTHENTICATION)** | Minimal .NET Web API issuing HMAC-SHA256 signed JWTs with role claims and configurable expiry. | `.NET` `JWT` `Role-based claims` |
+| 🎮 **[GameStore API](https://github.com/Subham-Bose/gamestore-application)** | CRUD API to browse, add, update and delete games, structured into controllers, services and data layers. | `.NET` `ASP.NET Core` `REST` |
 
 ## 🔭 Currently Exploring
 
