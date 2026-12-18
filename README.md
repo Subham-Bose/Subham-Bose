@@ -68,11 +68,11 @@ I build **maintainable web applications** with **C# / .NET** on the backend and 
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| 🗺️ **[CodeAtlas 3D](https://github.com/Subham-Bose/CodeAtlas-3D)** | Loads any C# / .NET solution with Roslyn, classifies each type (endpoint, service, repository, infrastructure) and renders an interactive, layered architecture diagram of components and their dependencies. | `.NET 10` `Roslyn` `ASP.NET Core` `Angular 21` `xUnit` `Vitest` |
 | 🌐 **[Key-Based Messaging](https://github.com/Subham-Bose/key-based-messaging)** | Full-stack demo where the backend returns message keys and parameters, and Angular resolves localized UI messages. | `.NET 10` `C# 14` `ASP.NET Core` `Angular 21` `Signals` |
 | 🔗 **[URL Shortening Service](https://github.com/Subham-Bose/URL-Shortening-Application)** | REST API that generates short URLs and redirects users to the original link. | `C#` `ASP.NET Core` `.NET` |
 | 🚗 **[License Plate Recognition API](https://github.com/Subham-Bose/License-Plate-Recognition)** | ASP.NET Core API that accepts image uploads and extracts license plate details via the PlateRecognizer API, with robust error handling. | `ASP.NET Core` `.NET 8` `REST` `Image upload` |
 | 🔐 **[JWT Authentication API](https://github.com/Subham-Bose/JWT_AUTHORIZATION_AUTHENTICATION)** | Minimal .NET Web API issuing HMAC-SHA256 signed JWTs with role claims and configurable expiry. | `.NET` `JWT` `Role-based claims` |
-| 🎮 **[GameStore API](https://github.com/Subham-Bose/gamestore-application)** | CRUD API to browse, add, update and delete games, structured into controllers, services and data layers. | `.NET` `ASP.NET Core` `REST` |
 
 ## 🔭 Currently Exploring
 
